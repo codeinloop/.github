@@ -42,6 +42,10 @@ GitLab CI/CD do primeiro `.gitlab-ci.yml` até a pipeline do merge request à pr
 
 - [video-editor-workflow](https://github.com/codeinloop/video-editor-workflow): edição de vídeo com Claude Code, WhisperX e HyperFrames, com timeline para o editor e shorts 9:16.
 
+**Hardware**
+
+- [hack-camera-mjsxj05cm](https://github.com/codeinloop/hack-camera-mjsxj05cm): câmera Xiaomi MJSXJ05CM sem a nuvem da Xiaomi, via UART: backup da flash, telnet e RTSP na rede local e uma API HTTP em Rust. Guia em português e inglês.
+
 ## Exemplos
 
 **Homelab e self-hosting**
